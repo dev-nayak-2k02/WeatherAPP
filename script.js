@@ -6,6 +6,7 @@ let inputCityName = document.querySelector("#cityInput");
 let citynm = document.querySelector(".city");
 let btn = document.querySelector(".btn");
 let form = document.querySelector("form");
+let tempreature = document.querySelector('.temp')
 
 let apiKey = `3e0c35ed5b1f70a0011794981607c4e5`;
 
@@ -28,6 +29,7 @@ async function showData(city) {
       document.querySelector(".all").textContent =
         `${geoData.results[0].admin1},${geoData.results[0].country}`;
       console.log(geoData);
+      console.log(data);
     } else {
       reject(new Error(`HTTP Error: ${response.status}`));
     }
