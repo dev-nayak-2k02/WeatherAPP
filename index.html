@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen bg-[#09090b] text-white flex items-center justify-center p-5">
+
+  <main class="w-full max-w-md">
+
+    <!-- Heading -->
+    <div class="mb-8 text-center">
+      <div class="inline-flex items-center justify-center w-12 h-12 rounded-xl bg-zinc-900 border border-zinc-800 mb-4">
+        <span class="text-2xl">🌤️</span>
+      </div>
+
+      <h1 class="text-3xl font-bold tracking-tight">
+        Weather App
+      </h1>
+
+      <p class="text-sm text-zinc-500 mt-2">
+        Discover weather conditions around the world.
+      </p>
+    </div>
+
+    <!-- Search Card -->
+    <section class="bg-zinc-900 border border-zinc-800 rounded-xl p-5 shadow-xl">
+
+      <form class="flex gap-2">
+
+        <input
+          type="text"
+          id=" "
+          placeholder="Search city..."
+          class="w-full min-w-0 bg-[#09090b] border border-zinc-800 rounded-lg px-4 py-3 text-sm text-white placeholder:text-zinc-500 outline-none focus:border-zinc-600 transition-all"
+        />
+
+        <button
+          type="button"
+          class="bg-white text-black px-5 rounded-lg text-sm font-semibold hover:bg-zinc-200 transition-all"
+        >
+          Search
+        </button>
+
+      </form>
+
+      <!-- Weather Information -->
+      <div class="mt-8">
+
+        <div class="flex items-center justify-between">
+
+          <div>
+            <p class="text-xs text-zinc-500 font-medium uppercase tracking-wider">
+              Current weather
+            </p>
+
+            <h2 class="text-2xl font-semibold mt-2">
+              Bhubaneswar
+            </h2>
+
+            <p class="text-sm text-zinc-500 mt-1">
+              Odisha, India
+            </p>
+          </div>
+
+          <div class="text-5xl">
+            ☀️
+          </div>
+
+        </div>
+
+        <!-- Temperature -->
+        <div class="mt-8">
+
+          <h3 class="text-7xl font-bold tracking-tighter">
+            29°
+            <span class="text-3xl text-zinc-500 font-medium">C</span>
+          </h3>
+
+          <p class="cs text-sm text-zinc-400 mt-2">
+            Clear sky
+          </p>
+
+        </div>
+
+        <!-- Divider -->
+        <div class="border-t border-zinc-800 my-7"></div>
+
+        <!-- Weather Details -->
+        <div class="grid grid-cols-2 gap-4">
+
+          <div class="bg-[#09090b] border border-zinc-800 rounded-lg p-4">
+            <p class="text-xs text-zinc-500">
+              Humidity
+            </p>
+
+            <h4 class="humid text-xl font-semibold mt-2">
+              65%
+            </h4>
+          </div>
+
+          <div class="bg-[#09090b] border border-zinc-800 rounded-lg p-4">
+            <p class="text-xs text-zinc-500">
+              Wind Speed
+            </p>
+
+            <h4 class="ws text-xl font-semibold mt-2">
+              12 km/h
+            </h4>
+          </div>
+
+          <div class="bg-[#09090b] border border-zinc-800 rounded-lg p-4">
+            <p class="text-xs text-zinc-500">
+              Feels Like
+            </p>
+
+            <h4 class="fl text-xl font-semibold mt-2">
+              31°C
+            </h4>
+          </div>
+
+          <div class="bg-[#09090b] border border-zinc-800 rounded-lg p-4">
+            <p class="text-xs text-zinc-500">
+              Pressure
+            </p>
+
+            <h4 class="pr text-xl font-semibold mt-2">
+              1012 hPa
+            </h4>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- Footer -->
+    <p class="text-center text-xs text-zinc-600 mt-6">
+      Weather data powered by OpenWeatherMap
+    </p>
+
+  </main>
+  <script src="./script.js"></script>
+</body>
+</html>
