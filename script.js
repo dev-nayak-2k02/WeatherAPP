@@ -3,8 +3,9 @@ let pressure = document.querySelector(".pr");
 let windSpeed = document.querySelector(".ws");
 let feelsLike = document.querySelector(".fl");
 let inputCityName = document.querySelector("#cityInput");
-let city = document.querySelector(".city");
+let citynm = document.querySelector(".city");
 let btn = document.querySelector(".btn");
+let form = document.querySelector("form")
 
 let apiKey = `3e0c35ed5b1f70a0011794981607c4e5`;
 
@@ -20,18 +21,26 @@ async function showData(city) {
       windSpeed.textContent = `${Math.floor(data.wind.speed)}Km/h`;
       feelsLike.textContent = `${Math.floor(data.main.feels_like)}°C`;
       pressure.textContent = `${Math.floor(data.main.pressure)}`;
-      city.textContent = `${inputCityName.value}`;
+      citynm.textContent = `${city}`;
     } else {
       reject(new Error(`HTTP Error: ${response.status}`));
     }
-  } catch (error) {}
+  } catch (error) {
+    alert('enter valid data');
+  }
 }
 
-showData('sambalpur')
 
-// btn.addEventListener('submit', (event)=>{
+// document.querySelector("form").addEventListener('submit', (event)=>{
 //     event.preventDefault();
-//     showData(inputCityName.value);
-//     city.textContent = `${inputCityName.value}`;
+//     console.log(inputCityName.value)
+//     showData('sambalpur');
 //     document.querySelector("form").reset();
 // })
+
+
+btn.addEventListener('submit', (event)=>{
+    event.preventDefault();
+    console.log(inputCityName)
+    // form.reset()
+})
