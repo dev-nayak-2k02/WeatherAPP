@@ -26,7 +26,7 @@ async function showData(city) {
       pressure.textContent = `${Math.floor(data.main.pressure)}`;
       citynm.textContent = `${city}`;
       document.querySelector(".all").textContent =
-        `${geoData.results[0].admin1, geoData.results[0].country}`;
+        `${geoData.results[0].admin1},${geoData.results[0].country}`;
       console.log(geoData);
     } else {
       reject(new Error(`HTTP Error: ${response.status}`));
@@ -35,13 +35,6 @@ async function showData(city) {
     alert(error);
   }
 }
-
-// document.querySelector("form").addEventListener('submit', (event)=>{
-//     event.preventDefault();
-//     console.log(inputCityName.value)
-//     showData('sambalpur');
-//     document.querySelector("form").reset();
-// })
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
