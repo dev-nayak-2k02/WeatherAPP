@@ -24,6 +24,7 @@ async function showData(city) {
       humidity.textContent = `${data.main.humidity}`;
       windSpeed.textContent = `${Math.floor(data.wind.speed)}Km/h`;
       feelsLike.textContent = `${Math.floor(data.main.feels_like)}°C`;
+      tempreature.textContent = `${Math.floor(data.main.temp_max)}° +`
       pressure.textContent = `${Math.floor(data.main.pressure)}`;
       citynm.textContent = `${city}`;
       document.querySelector(".all").textContent =
