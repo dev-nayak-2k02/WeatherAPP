@@ -16,6 +16,7 @@ async function showData(city) {
   try {
     const response = await fetch(getURL);
     const data = await response.json();
+    console.log(data);
     if (response.ok) {
       humidity.textContent = `${data.main.humidity}`;
       windSpeed.textContent = `${Math.floor(data.wind.speed)}Km/h`;
@@ -39,8 +40,8 @@ async function showData(city) {
 // })
 
 
-btn.addEventListener('submit', (event)=>{
+form.addEventListener('submit', (event)=>{
     event.preventDefault();
-    console.log(inputCityName)
-    // form.reset()
+    showData(inputCityName.value)
+    form.reset()
 })
