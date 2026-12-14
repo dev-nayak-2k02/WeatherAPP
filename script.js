@@ -3,9 +3,13 @@ let pressure = document.querySelector(".pr");
 let windSpeed = document.querySelector(".ws")
 let feelsLike = document.querySelector('.fl');
 let inputCityName = document.querySelector("#cityInput");
+let btn = document.querySelector(".btn")
 
 
 let apiKey = `3e0c35ed5b1f70a0011794981607c4e5`;
+
+
+
 let urlSender = new Promise(async (resolve, reject) => {
   const cityName = 'talcher'
   const getURL = `https://api.openweathermap.org/data/2.5/weather?q=${cityName}&appid=${apiKey}&units=metric`;
