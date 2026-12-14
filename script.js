@@ -20,15 +20,18 @@ async function showData(city) {
       windSpeed.textContent = `${Math.floor(data.wind.speed)}Km/h`;
       feelsLike.textContent = `${Math.floor(data.main.feels_like)}°C`;
       pressure.textContent = `${Math.floor(data.main.pressure)}`;
+      city.textContent = `${inputCityName.value}`;
     } else {
       reject(new Error(`HTTP Error: ${response.status}`));
     }
   } catch (error) {}
 }
 
-btn.addEventListener('submit', (event)=>{
-    event.preventDefault();
-    showData(inputCityName.value);
-    city.textContent = `${inputCityName.value}`;
-    document.querySelector("form").reset();
-})
+showData('sambalpur')
+
+// btn.addEventListener('submit', (event)=>{
+//     event.preventDefault();
+//     showData(inputCityName.value);
+//     city.textContent = `${inputCityName.value}`;
+//     document.querySelector("form").reset();
+// })
